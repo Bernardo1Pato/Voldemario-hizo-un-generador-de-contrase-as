@@ -1,0 +1,15 @@
+import random
+import time
+Elements = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+password = " "
+
+pass_length = int(input("introduzca el numero de digitos de la password:"))
+
+print ("Generando password...")
+time.sleep(3)
+
+for I in range (pass_length):
+    password += random.choice(Elements)
+
+print("Su password es:", password)
